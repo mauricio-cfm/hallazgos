@@ -1,0 +1,38 @@
+<div class="container">
+<a name="sube" id="sube"></a>	
+ <div class="row">	  
+  <div class="col-md-4">
+   <nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container-fluid">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+		  <nav><a href="#sube" data-id="sube"><button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#topFixedNavbar1" aria-expanded="false"><span class="sr-only">Toggle navigation</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button></a></nav>
+		  <a class="navbar-brand" href="index.php"><img src="img/1x/logo_mmdh.png"></img></a></div>
+      <!-- Collect the nav links, forms, and other content for toggling -->
+      <div class="collapse navbar-collapse" id="topFixedNavbar1">
+      </div>
+      <!-- /.navbar-collapse -->
+    </div>
+    <!-- /.container-fluid -->
+   </nav>
+  </div>	 
+ </div>	
+</div>
+	
+<div class="container">
+	<div class="row">
+	  <div class="col-md-4 home"><img src="img/home.jpg" class="img-responsive" alt="Placeholder image"></div>
+	</div>
+</div>
+	
+<div class="container">
+		<a id="region15" name="region15" class="margen_region"></a>
+  <div class="row">
+    <div class="col-md-4 interactivo">
+	    <span class="label label-interactivo">INTERACTIVO</span> 
+	</div>
+    <div class="col-md-4 hallazgos">
+	    <span class="label label-hallazgos">Hallazgos</span> 
+	</div>
+  </div>
+</div>

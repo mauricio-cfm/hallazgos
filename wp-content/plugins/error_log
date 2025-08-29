@@ -1,0 +1,5 @@
+[20-Mar-2020 08:24:00 UTC] PHP Fatal error:  Call to undefined function add_action() in /home/museo/public_html/interactivos/hallazgos/wp-content/plugins/hello.php on line 60
+[25-Mar-2020 15:58:34 UTC] PHP Fatal error:  Call to undefined function add_action() in /home/museo/public_html/interactivos/hallazgos/wp-content/plugins/hello.php on line 60
+[16-Apr-2020 16:30:34 UTC] PHP Fatal error:  Call to undefined function add_action() in /home/museo/public_html/interactivos/hallazgos/wp-content/plugins/hello.php on line 60
+[07-Jun-2020 21:50:48 UTC] PHP Fatal error:  Call to undefined function add_action() in /home/museo/public_html/interactivos/hallazgos/wp-content/plugins/hello.php on line 60
+[25-Jul-2020 11:16:17 UTC] PHP Fatal error:  Call to undefined function add_action() in /home/museo/public_html/interactivos/hallazgos/wp-content/plugins/hello.php on line 60
